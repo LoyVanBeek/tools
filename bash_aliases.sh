@@ -39,3 +39,9 @@ alias netstat='grc netstat'
 
 alias "c=xclip -selection clipboard"
 alias "v=xclip -o"
+
+function open-geopackage {
+        local gpkg="${1:?Usage: open-geopackage <file.gpkg>}"
+        echo "Opening $gpkg"
+        dbeaver-ce -con "driver=sqlite|database=$(readlink -f -- "$gpkg")"
+}
