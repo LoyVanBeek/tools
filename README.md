@@ -19,3 +19,4 @@ Also installs a set of apt and pip packages I often use.
 - Include
     - [`atuin`](https://github.com/ellie/atuin)
     - [Mergiraf](https://mergiraf.org/usage.html)
+    - [`uv`](https://github.com/astral-sh/uv)
